@@ -1,0 +1,8 @@
+{
+  "name": "Remix Ashraf Street Heritage Tour",
+  "description": "Explore historic Cairo with Marwan the Masked Guide through an offline interactive map, bilingual voiceovers, quizzes, and fully editable content.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
